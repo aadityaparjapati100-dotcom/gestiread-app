@@ -1,0 +1,4 @@
+# OPTIONAL: only for the /api/landmarks endpoint. mediapipe has no Python 3.13/3.14 build,
+# so this needs a Python 3.9-3.12 environment. The app works fine without it.
+mediapipe==0.10.14
+numpy<2
